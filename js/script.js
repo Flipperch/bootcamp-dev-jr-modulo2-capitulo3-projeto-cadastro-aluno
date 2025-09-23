@@ -100,15 +100,21 @@ function addNewRow(student) {
 
     //Insert student email
     var emailNode = document.createTextNode(student.email);
-    newRow.insertCell().appendChild(emailNode);
+    var cell = newRow.insertCell();
+    cell.className = 'd-none d-md-table-cell'; //Responsive
+    cell.appendChild(emailNode);
 
     //Insert student phone
     var phoneNode = document.createTextNode(student.phone);
-    newRow.insertCell().appendChild(phoneNode);
+    cell = newRow.insertCell();
+    cell.className = 'd-none d-md-table-cell'; //Responsive
+    cell.appendChild(phoneNode);
 
     //Insert student idCurse
     var curseNode = document.createTextNode(curses[student.idCurse - 1].name);
-    newRow.insertCell().appendChild(curseNode);
+    cell = newRow.insertCell();
+    cell.className = 'd-none d-md-table-cell'; //Responsive
+    cell.appendChild(curseNode);
 
     //Insert student period
     var periodNode = "";
@@ -119,5 +125,7 @@ function addNewRow(student) {
     } else if (student.period == 3) {
         periodNode = document.createTextNode("Noite");
     }
-    newRow.insertCell().appendChild(periodNode);
+    cell = newRow.insertCell();
+    cell.className = 'd-none d-md-table-cell'; //Responsive
+    cell.appendChild(periodNode);
 }
