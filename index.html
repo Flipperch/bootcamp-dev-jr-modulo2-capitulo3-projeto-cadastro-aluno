@@ -18,6 +18,70 @@
             <div class="display-6">
                 Formulário de Cadastro
             </div>
+            <div class="row">
+                <div class="col-md-10 offset-md-1">
+                    <form onsubmit="return false" id="studentForm">
+                        <div class="row mb-3 mt-3">
+                            <label for="inputName" class="col-sm-2 col-form-label">Nome</label>
+                            <div class="col-sm-10">
+                                <input type="text" class="form-control" id="inputName" required>
+                            </div>
+                        </div>
+                        <div class="row mb-3 mt-3">
+                            <label for="inputEmail" class="col-sm-2 col-form-label">Email</label>
+                            <div class="col-sm-4">
+                                <input type="email" class="form-control" id="inputEmail" required>
+                            </div>
+                            <label for="inputPhone" class="col-sm-2 col-form-label">Telefone</label>
+                            <div class="col-sm-4">
+                                <input type="text" class="form-control" id="inputPhone" required>
+                            </div>
+                        </div>
+                        <div class="row mb-3 mt-3">
+                            <label for="selectCurse" class="col-sm-2 col-form-label">Curso</label>
+                            <div class="col-sm-4">
+                                <select class="form-select" aria-label="Selecione o curso" id="selectCurse" required>
+                                    <option selected disabled value="">Selecione o curso</option>
+                                    <option value="1">Angular</option>
+                                    <option value="2">HTML</option>
+                                    <option value="3">Java</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="row mb-3 mt-3">
+                            <label class="col-sm-2 col-form-label">Período</label>
+                            <div class="col-sm-4">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="radioPeriod" id="radioManha"
+                                        value=1 checked>
+                                    <label class="form-check-label" for="radioManha">
+                                        Manhã
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="radioPeriod" id="radioTarde"
+                                        value=2>
+                                    <label class="form-check-label" for="radioTarde">
+                                        Tarde
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="radioPeriod" id="radioNoite"
+                                        value=3>
+                                    <label class="form-check-label" for="radioNoite">
+                                        Noite
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row mb-3 mt-3">
+                            <div class="col-sm-4">
+                                <button type="submit" class="btn btn-primary">Cadastrar</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
         </section>
         <hr>
         <section>
