@@ -58,6 +58,32 @@ function loadStudents() {
     }
 }
 
+//Save new student
+function save() {
+    var student = {
+        id: students.length + 1,
+        name: document.getElementById("inputName").value,
+        email: document.getElementById("inputEmail").value,
+        phone: document.getElementById("inputPhone").value,
+        idCurse: document.getElementById("selectCurse").value,
+        period: getSelectedRadioValue("radioPeriod").value
+    };
+    addNewRow(student);
+    students.push(student);
+    document.getElementById("studentForm").reset();
+}
+
+//Get selected radio button
+function getSelectedRadioValue(name) {
+    var radios = document.getElementsByName(name);
+    for (var i = 0; i < radios.length; i++) {
+        if (radios[i].checked) {
+            return radios[i];
+        }
+    }
+    return null;
+}
+
 //Add new row
 function addNewRow(student) {
     var table = document.getElementById("studentsTable");
@@ -92,6 +118,6 @@ function addNewRow(student) {
         periodNode = document.createTextNode("Tarde");
     } else if (student.period == 3) {
         periodNode = document.createTextNode("Noite");
-    }    
+    }
     newRow.insertCell().appendChild(periodNode);
 }
